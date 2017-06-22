@@ -6,6 +6,8 @@ Class Sniper {
     int y;
     int ay;  // acceleration for jump
     string state;  // idle, walk, sniping, jump, die
+
+    function gravity();
 }
 
 Class NPC extends Sniper {
