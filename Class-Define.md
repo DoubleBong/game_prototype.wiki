@@ -4,6 +4,7 @@
 Class Sniper {
     int x;
     int y;
+    int ay;  // acceleration for jump
     string state;  // idle, walk, sniping, jump, die
 }
 
@@ -34,6 +35,7 @@ Class Bullet {
 Class Sniper {
     int x;
     int y;
+    int ay; // acceleration for jump
     int state;  // idle, walk, sniping, jump, die
     int motion;
     int dir;
