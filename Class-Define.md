@@ -1,14 +1,18 @@
+````
 -- Server Side -- 
+
 Class Sniper {
     int x;
     int y;
     string state;  // idle, walk, sniping, jump, die
 }
+
 Class NPC extends Sniper {
     int dest {x:?, y:?};
     int restTime;
     int snipingTime;
 }
+
 Class Player extends Sniper {
     string state; // shoot
 }
@@ -34,14 +38,18 @@ Class Sniper {
     int motion;
     int dir;
 }
+
 Class Player extends Sniper {
     function shoot();
 }
+
 Class NPC extends Sniper {
 }
+
 Class map {
     ?
 }
+
 Class Bullet {
     int x;
     int y;
